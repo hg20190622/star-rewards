@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npx svg2png-cli *)",
+      "Bash(node -e ' *)",
+      "Bash(npx kill-port *)",
+      "Bash(npx cap *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
