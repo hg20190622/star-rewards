@@ -20,8 +20,9 @@ export default function Home({ store }) {
   }
 
   const handleAddStars = () => {
-    if (starAmount > 0) {
-      addStars(starAmount, starReason || '手动奖励')
+    const amount = parseInt(starAmount) || 0
+    if (amount > 0) {
+      addStars(amount, starReason || '手动奖励')
       setShowAddModal(false)
       setStarAmount(1)
       setStarReason('')
@@ -62,7 +63,15 @@ export default function Home({ store }) {
                 type="number"
                 min="1"
                 value={starAmount}
-                onChange={(e) => setStarAmount(parseInt(e.target.value) || 1)}
+                onChange={(e) => {
+                  const val = e.target.value
+                  if (val === '') {
+                    setStarAmount('')
+                  } else {
+                    const num = parseInt(val)
+                    if (num > 0) setStarAmount(num)
+                  }
+                }}
                 className="w-full border border-gray-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-500"
               />
             </div>
