@@ -19,7 +19,8 @@
       "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396253518/logs\")",
       "Bash(git commit *)",
       "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396526741/jobs\")",
-      "Bash(npm list *)"
+      "Bash(npm list *)",
+      "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396610190/jobs\")"
     ]
   }
 }
