@@ -8,7 +8,16 @@
       "Bash(npx kill-port *)",
       "Bash(npx cap *)",
       "Bash(git init *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit: 星星奖励 - Electron桌面应用 + Android支持 *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "Bash(gh run *)",
+      "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs?per_page=1\")",
+      "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396253518/jobs\")",
+      "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396253518/logs\")",
+      "Bash(git commit *)"
     ]
   }
 }
