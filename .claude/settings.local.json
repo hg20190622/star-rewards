@@ -23,7 +23,8 @@
       "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396610190/jobs\")",
       "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27396927826/jobs\")",
       "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27397213309/jobs\")",
-      "Bash(npm uninstall *)"
+      "Bash(npm uninstall *)",
+      "Bash(curl -s \"https://api.github.com/repos/hg20190622/star-rewards/actions/runs/27397461014/jobs\")"
     ]
   }
 }
